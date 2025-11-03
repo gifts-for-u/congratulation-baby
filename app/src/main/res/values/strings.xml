@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Happy Graduation Baby</string>
+    <string name="content_description_previous">Foto sebelumnya</string>
+    <string name="content_description_next">Foto selanjutnya</string>
+    <string name="content_description_finish">Selesai</string>
+    <string name="content_description_retry">Coba lagi</string>
+    <string name="content_description_back">Kembali</string>
+    <string name="filter_cover_description">Sampul filter TikTok</string>
+</resources>
